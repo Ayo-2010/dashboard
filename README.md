@@ -2,6 +2,14 @@
 
 An analytics dashboard that runs entirely on local sample data.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Four stat cards with values, up or down percentage change and inline SVG sparklines
